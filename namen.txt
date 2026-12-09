@@ -3,3 +3,4 @@ plakat01 = STUBN MC Clubhaus – Komm vorbei!
 plakat02 = D.I.S.C.O Schlagertempel
 plakat03 = WFS-Universum (wolffchen.de)
 plakat04 = Babylon_3D_Show_1240x1754
+plakat05 = Weihnachtszeit im Ostfriesen-Stübchen
