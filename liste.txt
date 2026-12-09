@@ -3,7 +3,7 @@
 # Erlaubt sind plakat01 bis plakat20 (Dateien plakat01.jpg … plakat20.jpg).
 
 anzeigedauer = 15
-stand = 5
+stand = 6
 
 # STUBN MC Clubhaus – Komm vorbei!
 plakat01
@@ -14,6 +14,6 @@ plakat02
 # WFS-Universum (wolffchen.de)
 plakat03
 
-# Babylon_ Das goldene 3D-Spektakel
+# Babylon_3D_Show_1240x1754
 plakat04
 
