@@ -3,7 +3,7 @@
 # Erlaubt sind plakat01 bis plakat20 (Dateien plakat01.jpg … plakat20.jpg).
 
 anzeigedauer = 15
-stand = 8
+stand = 9
 
 # Weihnachtszeit im Ostfriesen-Stübchen
 plakat05
@@ -22,4 +22,7 @@ plakat04
 
 # Oli Matrix’ virtuelle Welten
 plakat06
+
+# DJ Snoop Schlagertempel Plakat
+plakat07
 
