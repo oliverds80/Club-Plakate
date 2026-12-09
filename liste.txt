@@ -3,7 +3,7 @@
 # Erlaubt sind plakat01 bis plakat20 (Dateien plakat01.jpg … plakat20.jpg).
 
 anzeigedauer = 15
-stand = 7
+stand = 8
 
 # Weihnachtszeit im Ostfriesen-Stübchen
 plakat05
@@ -19,4 +19,7 @@ plakat03
 
 # Babylon_3D_Show_1240x1754
 plakat04
+
+# Oli Matrix’ virtuelle Welten
+plakat06
 
