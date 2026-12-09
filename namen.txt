@@ -1,0 +1,4 @@
+# Namen der Plakate (nur für den Plakat-Manager, die Welten lesen diese Datei nicht)
+plakat01 = STUBN MC Clubhaus – Komm vorbei!
+plakat02 = D.I.S.C.O Schlagertempel
+plakat03 = WFS-Universum (wolffchen.de)

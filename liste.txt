@@ -1,15 +1,16 @@
-# Ostfriesen-Stübchen – Veranstaltungsplakate
-# Jede Zeile mit einer Plakatnummer wird angezeigt – in dieser Reihenfolge.
-# Zeile löschen oder mit # beginnen = Plakat wird nicht mehr gezeigt.
+# Veranstaltungsplakate – gemeinsam für alle Welten mit Plakatrahmen
+# Wird vom Plakat-Manager auf Olis PC geschrieben. Nur die aufgeführten Plätze werden gezeigt, in dieser Reihenfolge.
 # Erlaubt sind plakat01 bis plakat20 (Dateien plakat01.jpg … plakat20.jpg).
-# Nach jeder Änderung die Zahl bei 'stand' um 1 erhöhen.
 
-anzeigedauer = 25
-stand = 3
+anzeigedauer = 15
+stand = 4
 
 # STUBN MC Clubhaus – Komm vorbei!
 plakat01
+
+# D.I.S.C.O Schlagertempel
 plakat02
 
 # WFS-Universum (wolffchen.de)
 plakat03
+
