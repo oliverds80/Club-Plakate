@@ -3,7 +3,7 @@
 # Erlaubt sind plakat01 bis plakat20 (Dateien plakat01.jpg … plakat20.jpg).
 
 anzeigedauer = 15
-stand = 9
+stand = 10
 
 # Weihnachtszeit im Ostfriesen-Stübchen
 plakat05
@@ -25,4 +25,7 @@ plakat06
 
 # DJ Snoop Schlagertempel Plakat
 plakat07
+
+# Glamouröse Babylon Club Eröffnung
+plakat08
 

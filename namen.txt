@@ -6,3 +6,4 @@ plakat04 = Babylon_3D_Show_1240x1754
 plakat05 = Weihnachtszeit im Ostfriesen-Stübchen
 plakat06 = Oli Matrix’ virtuelle Welten
 plakat07 = DJ Snoop Schlagertempel Plakat
+plakat08 = Glamouröse Babylon Club Eröffnung
