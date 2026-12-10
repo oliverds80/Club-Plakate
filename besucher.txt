@@ -1,9 +1,9 @@
-stand=2026-12-10 02:47
+stand=2026-12-11 00:05
 kw=50
-heute=4
+heute=5
 welten=5
-w1=Ostfriesen-Stübchen|-|-|-|2|-|-|-|2678
-w2=Kirmes|-|-|-|0|-|-|-|584
-w3=Babylon Club|-|-|-|15|-|-|-|111
-w4=Campingplatz|-|-|-|0|-|-|-|60
-w5=Raumstation|-|-|-|0|-|-|-|108
+w1=Ostfriesen-Stübchen|-|-|-|2|0|-|-|2678
+w2=Kirmes|-|-|-|0|0|-|-|584
+w3=Babylon Club|-|-|-|15|0|-|-|111
+w4=Campingplatz|-|-|-|0|0|-|-|60
+w5=Raumstation|-|-|-|0|0|-|-|108
