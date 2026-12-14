@@ -1,0 +1,25 @@
+# Welten-Steuerung – wird vom Programm „Welten-Steuerung“ auf Ollis PC geschrieben.
+# deko:   datum (Automatik) | an | aus
+# wetter: auto (nach Jahreszeit) | schnee | regen | klar
+
+stand = 2026-12-14 08:19:37
+
+# Babylon Club
+babylon.deko = datum
+babylon.wetter = auto
+
+# Ostfriesen-Stübchen
+stuebchen.deko = datum
+stuebchen.wetter = auto
+
+# Kirmes
+kirmes.deko = datum
+kirmes.wetter = auto
+
+# Raumstation
+raumstation.deko = datum
+raumstation.wetter = auto
+
+# Campingplatz
+camping.deko = datum
+camping.wetter = auto
