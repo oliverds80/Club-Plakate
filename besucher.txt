@@ -1,4 +1,4 @@
-stand=2026-12-16 00:14
+stand=2026-12-16 00:20
 kw=51
 heute=3
 welten=6
@@ -7,4 +7,4 @@ w2=Kirmes|0|14|0|-|-|-|-|606
 w3=Babylon Club|12|1|0|-|-|-|-|174
 w4=Campingplatz|1|0|0|-|-|-|-|61
 w5=Raumstation|0|0|0|-|-|-|-|108
-w6=MATRIX Cruise|-|-|0|-|-|-|-|1
+w6=MATRIX Cruise|-|-|3|-|-|-|-|4
