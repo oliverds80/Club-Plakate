@@ -1,10 +1,10 @@
-stand=2026-12-21 22:41
+stand=2026-12-21 23:04
 kw=52
 heute=1
 welten=6
 w1=Ostfriesen-Stübchen|0|-|-|-|-|-|-|2704
 w2=Kirmes|0|-|-|-|-|-|-|609
-w3=Babylon Club|4|-|-|-|-|-|-|184
+w3=Babylon Club|5|-|-|-|-|-|-|185
 w4=Campingplatz|0|-|-|-|-|-|-|61
 w5=Raumstation|0|-|-|-|-|-|-|108
-w6=MATRIX Cruise|5|-|-|-|-|-|-|46
+w6=MATRIX Cruise|6|-|-|-|-|-|-|47
