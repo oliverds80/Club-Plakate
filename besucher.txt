@@ -1,8 +1,8 @@
-stand=2026-12-24 01:53
+stand=2026-12-24 02:23
 kw=52
 heute=4
 welten=5
-w1=Ostfriesen-Stübchen|0|0|2|6|-|-|-|2712
+w1=Ostfriesen-Stübchen|0|0|2|8|-|-|-|2714
 w2=Kirmes|3|5|0|0|-|-|-|617
 w3=Babylon Club|5|5|7|0|-|-|-|197
 w4=Campingplatz|0|17|53|0|-|-|-|131
